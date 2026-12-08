@@ -2,7 +2,7 @@
 
 Aquí se descarga **Zasclip**, el programa que convierte tus clips de juego en Shorts verticales y carruseles con la marca de tu canal. Corre en tu PC.
 
-Página: **https://zazclip.vercel.app**
+Página: **https://zasclip.vercel.app**
 
 Este repositorio solo guarda el instalador. El código del programa no está aquí.
 
